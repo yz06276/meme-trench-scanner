@@ -1,0 +1,10 @@
+{
+  "name": "meme-trench-scanner",
+  "description": "Meme Trench Scanner v1.0 — Agentic Wallet TEE signing automated trading bot. onchainos CLI driven, 11 Solana Launchpads coverage, 5m/15m signal detection, 7-layer exit system, TraderSoul AI observation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "yz06276"
+  },
+  "license": "MIT",
+  "keywords": ["meme", "scanner", "solana", "trading-bot", "onchainos", "memepump"]
+}
